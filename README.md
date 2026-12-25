@@ -1,1 +1,1 @@
-# project-2_AI
+#vercel-AI-SDK
